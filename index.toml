@@ -2127,11 +2127,6 @@ hash = "95242514427f756d163b43477d78d85083c99138dfe142d3a5e11ec8eec4bcee"
 metafile = true
 
 [[files]]
-file = "mods/waystones-teleport-pets.pw.toml"
-hash = "fa4292f4eb02dd86e6ee61ac0d973773eb760766aa8e6ee7cb14629fce8444fa"
-metafile = true
-
-[[files]]
 file = "mods/waystones.pw.toml"
 hash = "03b1945f985d8f20d077e70eebff66c6b2f000918a6c4f834d9161dbe654cfa4"
 metafile = true
